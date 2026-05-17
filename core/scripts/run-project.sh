@@ -2,7 +2,7 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-HQ_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
+export HQ_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 TARGET="${HQ_ROOT}/.claude/scripts/run-project.sh"
 
 if [[ ! -f "$TARGET" ]]; then
