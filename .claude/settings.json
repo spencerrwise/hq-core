@@ -188,7 +188,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/master-hook.sh PreToolUse",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/master-hook.sh PreToolUse",
             "timeout": 30
           }
         ]
@@ -319,7 +319,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/master-hook.sh PostToolUse",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/master-hook.sh PostToolUse",
             "timeout": 30
           }
         ]
@@ -355,7 +355,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/master-hook.sh PreCompact",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/master-hook.sh PreCompact",
             "timeout": 30
           }
         ]
@@ -391,7 +391,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/master-hook.sh Stop",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/master-hook.sh Stop",
             "timeout": 30
           }
         ]
@@ -446,7 +446,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/master-hook.sh SessionStart",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/master-hook.sh SessionStart",
             "timeout": 30
           }
         ]
@@ -472,7 +472,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/master-hook.sh UserPromptSubmit",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/master-hook.sh UserPromptSubmit",
             "timeout": 30
           }
         ]
@@ -483,7 +483,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/master-hook.sh Notification",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/master-hook.sh Notification",
             "timeout": 30
           }
         ]
@@ -494,7 +494,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/master-hook.sh SubagentStop",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/master-hook.sh SubagentStop",
             "timeout": 30
           }
         ]
@@ -505,7 +505,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/master-hook.sh SessionEnd",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/master-hook.sh SessionEnd",
             "timeout": 30
           }
         ]
